@@ -9,6 +9,7 @@ NOTE_BY_INDEX = {
     0: 'C',
     1: 'D',
     2: 'E',
+    3: 'A',
     # коли додасте картинки F/G — просто розширте мапу:
     # 3: 'F',
     # 4: 'G',
@@ -31,8 +32,11 @@ def draw_keys(screen, key_rects, pressed_keys):
 
     update_and_draw_flying_notes(screen)
 
+start_x = WINDOW_WIDTH / 2 - (100 * 7 / 2)
+start_y = WINDOW_HEIGHT / 2 - (250 / 2)
 
-def create_key_rects(num_keys, start_x=50, start_y=100, key_width=100, key_height=250):
+
+def create_key_rects(num_keys, start_x=start_x, start_y=start_y, key_width=100, key_height=250):
     rects = []
     for i in range(num_keys):
         x = start_x + i * key_width

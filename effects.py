@@ -5,11 +5,14 @@ from settings import BLACK
 C_IMG = transform.scale(image.load('assets/images/notes/c.png'), (50, 50))
 D_IMG = transform.scale(image.load('assets/images/notes/d.png'), (50, 50))
 E_IMG = transform.scale(image.load('assets/images/notes/e.png'), (50, 50))
+A_IMG = transform.scale(image.load('assets/images/notes/a.png'), (50, 50))
+
 
 NOTES_IMAGES = {
     'C': C_IMG,
     'D': D_IMG,
     'E': E_IMG,
+    'A': A_IMG,
 }
 
 _FLYING_NOTES = []
